@@ -10,7 +10,9 @@ export default function App(){
         <View style={styles.box}>
             <Text style={styles.textTitle}>HOME</Text>
             <Button title="ไปหน้า 2" onPress={() =>router.navigate('/rectangle')}/>
+            <Button title="ไปหน้า 3" onPress={() =>router.navigate('/speed')}/>
         </View>
+        
     )
 
 }

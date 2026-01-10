@@ -1,13 +1,15 @@
 import { Text, Button, StyleSheet, View, TextInput } from "react-native"; 
 import { useState } from "react";
+import { useRouter } from "expo-router";
 
 export default function  Rectengle(){
 
+         const router = useRouter()
     const [area, setArea] = useState(0)
     const [width, setWidth] = useState(0)
     const [length, setLength] = useState(0)
 
-    function RectanglaCal(){
+    function rectanglaCal(){
         var result = width * length
         setArea(result)
     }
@@ -36,7 +38,7 @@ export default function  Rectengle(){
              onChangeText={(l) => setLength(Number(l))}
               />
         
-        <Button title="คำนวน"/>
+        <Button title="คำนวน" onPress={() => rectanglaCal()}/>
         </View>
     )
 
